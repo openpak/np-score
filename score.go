@@ -79,7 +79,7 @@ type Service struct {
 	Core        Core
 	Tickets     *ticket.Signer
 	LB          pb.LeaderboardsClient // the neutral leaderboards service
-	ResourceKey []byte                // ranking resource key, firmware key at VSH firmware slot offset
+	ResourceKey []byte                // owner-local ranking resource key (verify mode 5)
 	Titles      map[string]Title
 	RecordFQDN  string
 	ViewFQDN    string

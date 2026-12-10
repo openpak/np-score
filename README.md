@@ -41,7 +41,7 @@ Board fields: `ascending` (lower ranks higher), `force_update` (every record rep
 the console rejects its leaderboard views.
 
 Example, Terraria (BLES01938, `NPWR04270_00`): five plain score boards, higher is better, recovered from the
-game executable (`private protocol notes` in the research repo). The defaults for the limits apply.
+Default title limits match observed console protocol traffic.
 
 ```json
 {
